@@ -1,0 +1,30 @@
+* { box-sizing: border-box }
+body {
+  margin: auto;
+  max-width: 1080px;
+  padding: 0 5vw;
+  background: #f7f5eb;
+  color: #172f39;
+  font: 18px/1.6 Arial, sans-serif;
+}
+nav { display: flex; flex-wrap: wrap; align-items: center; gap: 1em; padding: 22px 0; border-bottom: 1px solid }
+strong { margin-right: auto; font-size: 24px }
+a { color: #164ea0; text-underline-offset: 5px }
+nav a { color: inherit; text-decoration: none }
+nav a[aria-current], a:hover { text-decoration: underline; color: #164ea0 }
+nav a[aria-current] { font-weight: bold }
+button { cursor: pointer; border: 0; border-radius: 30px; background: #164ea0; color: white; padding: 12px 20px; font-size: 15px }
+button:hover { background: #123563 }
+main { margin: 8vh auto; max-width: 760px }
+article, section { padding: clamp(20px,5vw,56px); border: 1px solid; background: #fffef9; box-shadow: 7px 7px #ffb955 }
+small { color: #164ea0; text-transform: uppercase; letter-spacing: .1em; font-weight: bold }
+h1 { font: bold clamp(35px,6vw,72px)/1.07 Georgia, serif; margin: .45em 0; overflow-wrap: anywhere }
+ul { padding: 0; list-style: none }
+li { border-top: 1px solid #ccd4d5; padding: 14px 0 }
+label { display: block; margin-top: 35px; font-size: 15px }
+input { width: 100%; padding: 12px; margin-top: 6px; border: 1px solid #788989; font: inherit }
+@media(max-width: 620px) {
+  nav { font-size: 16px; gap: 12px }
+  strong { width: 100% }
+  main { margin-top: 30px }
+}
